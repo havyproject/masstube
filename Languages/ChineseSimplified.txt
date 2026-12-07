@@ -1,0 +1,185 @@
+﻿; **********************************************************************
+; ***                                                                ***
+; *** Chinese Simplified language for MassTube 2027 v22.2.0.237      ***
+; ***                                                                ***
+; *** Translated by 大眼仔~旭 (wcxu21@126.com)                        ***
+; ***                                                                ***
+; *** Last revision: December 6, 2026                                ***
+; ***                                                                ***
+; **********************************************************************
+
+[OpcionesIdioma]
+NombreIdioma=Chinese Simplified (简体中文)
+
+[Textos]
+FrmMassTube_MnuArchivo_Caption=文件
+FrmMassTube_MnuSalir_Caption=退出应用程序
+FrmMassTube_MnuOpciones_Caption=选项
+FrmMassTube_MnuIdioma_Caption=语言
+FrmMassTube_MnuTraducirAMasIdiomas_Caption=帮助我们并自行翻译成本地语言！
+FrmMassTube_MnuDestFolder_Caption=更改下载文件夹...
+FrmMassTube_MnuHistorial_Caption=历史管理器
+FrmMassTube_MnuLimpiarHistorial_Caption=清理...
+FrmMassTube_MnuRespaldarHistorial_Caption=备份...
+FrmMassTube_MnuImportarHistorial_Caption=导入...
+FrmMassTube_MnuLogin_Caption=登录
+FrmMassTube_MnuLoginActive_Caption=使用 YouTube 帐户
+FrmMassTube_MnuAudioTrack_Caption=为音轨指定首选语言...
+FrmMassTube_Use256Quality_Caption=获取 256k 音频，而不是 128k（如果可用）（高级）
+FrmMassTube_MnuSiempreVisible_Caption=窗口总在最前
+FrmMassTube_MnuRecordarPosicionVentana_Caption=记住当前窗口位置
+FrmMassTube_MnuMinimizar_Caption=最小化窗口而不是退出
+FrmMassTube_UseAV1Codec_Caption=获取 MP4 的 AV1 编解码器而不是 H264（如果可用）
+FrmMassTube_MnuAyuda_Caption=帮助
+FrmMassTube_MnuPrereqs_Caption=先决条件（逐步检查）
+FrmMassTube_MnuPrereqs2_Caption=推荐工具
+FrmMassTube_MnuFirefox_Caption=下载并安装 Mozilla Firefox
+FrmMassTube_MnuFirefox2_Caption=在 Firefox 中检查 YouTube 登录
+FrmMassTube_MnuCerts_Caption=下载并安装根证书更新
+FrmMassTube_MnuKB2999226_Caption=下载并安装 KB2999226 更新
+FrmMassTube_MnuKB3126587_Caption=下载并安装 KB3126587 更新
+FrmMassTube_MnuW7DLL_Caption=下载并安装 Win Core Path x86 DLL
+FrmMassTube_MnuKLite_Caption=下载并安装 K-Lite 编解码器包
+FrmMassTube_MnuSubs_Caption=在线下载字幕
+FrmMassTube_MnuContentNotSupported_Caption=不支持的内容信息
+FrmMassTube_MnuFacebookWeb_Caption=访问 Facebook 页面
+FrmMassTube_MnuSitioOficial_Caption=访问官方网站
+FrmMassTube_MnuJuegoMJ_Caption=来玩迈克尔·杰克逊记忆拼图游戏！
+FrmMassTube_MnuJuegoMB_Caption=来玩披头士乐队记忆拼图游戏！
+FrmMassTube_MnuJuegoME_Caption=来玩表情符号记忆拼图游戏！
+FrmMassTube_MnuAppIE_Caption=解包并提取基于 Inno Setup 的安装程序！
+FrmMassTube_MnuCheckUpdates_Caption=检查更新...
+FrmMassTube_MnuPlus_Caption=捐赠并享受 Ultra 版
+FrmMassTube_MnuAcercaDe_Caption=关于 %s...
+FrmMassTube_BtnHistorialShow_Hint=显示历史列表
+FrmMassTube_BtnHistorialHide_Hint=隐藏历史列表
+FrmMassTube_BtnAnalizar_Hint=左键单击：搜索视频 %s 右键单击：打开下载文件夹
+FrmMassTube_EdtEnlace_TextHint=在此输入 YouTube 视频链接
+FrmMassTube_Label2_Caption=将 YouTube 视频链接粘贴到上面的文本栏中，或者从您的网页浏览器拖放链接到此窗口。
+FrmMassTube_Image1_Hint=点击这里立即测试一个 YouTube 视频！
+FrmMassTube_SaveDialog1_Title=备份历史
+FrmMassTube_SaveDialog1_Filter=%s 历史文件 %s
+FrmMassTube_OpenDialog1_Title=导入历史
+FrmMassTube_OpenDialog1_Filter=%s 历史文件 %s
+FrmMassTube_PopItemMostrarAplicacion_Caption=显示主窗口
+
+FrmDestinationFolder_Caption=更改下载文件夹
+FrmDestinationFolder_Label1_Caption=左键单击路径栏选择新文件夹，右键单击浏览。
+
+FrmHistorial_Caption=清理历史
+FrmHistorial_Label1_Caption=点击您想要从历史记录中删除的视频复选框。
+FrmHistorial_MnuChequearTodos_Caption=检查全部
+FrmHistorial_MnuChequearNada_Caption=取消检查全部
+
+FrmAbout_Caption=关于 %s
+FrmAbout_Label2_Caption=版本 %s
+FrmAbout_Label5_Caption=特别感谢：
+FrmAbout_BtnDonar_Caption=捐赠并享受 Ultra 版
+FrmAbout_BtnCreditos_Caption=显示其他致谢...
+
+FrmActualizador_Caption=%s 更新器
+FrmActualizador_BtnDescargar_Caption=下载
+FrmActualizador_LblEstado_Caption1=正在检查更新，请稍候...
+FrmActualizador_LblEstado_Caption2=%s %s v%s 已发布！
+FrmActualizador_LblEstado_Caption3=%s %s 已是最新版本。
+FrmActualizador_LblEstado_Caption4=尝试运行更新程序时发生错误。
+
+FrmRegApp_Caption=捐赠并享受 Ultra 版
+FrmRegApp_LblDescripcion_Caption=您正在使用的是 %s 版本的 %s。通过捐赠切换到 %s 并享受以下好处：
+FrmRegApp_MemBeneficios_Lines=- 在 24 小时内收到捐赠密钥至您的邮箱。%s- 启用 4K、Quad HD 和 8K 分辨率的视频下载。%s- 支持不同语言音频轨道的视频下载。%s- 启用 MP4 格式的 AV1 编解码器视频下载。%s- 启用 256k 质量的音频下载。%s- 启用最高质量的 MP3、FLAC、OGG 和 M4A 音频转换。%s- 启用从 XVideos 站点（成人内容）下载高质量视频。
+
+FrmLoginMsg_Caption=在 Firefox 中登录 YouTube
+FrmLoginMsg_WithoutAcountInformationCaption=无需使用 YouTube 账号
+FrmLoginMsg_LblMsg_Caption=由于 YouTube 目前存在一些限制，建议您使用已登录的 YouTube 帐户，以便 MassTube 可以获取并下载所有内容。%s%s为此，您需要下载并安装 Firefox 浏览器，打开该浏览器并访问 YouTube.com 页面并登录。最后，在 MassTube 登录菜单中启用该选项并重新加载格式列表。
+FrmLoginMsg_LblMsg_Caption2=由于 YouTube 目前存在一些限制，建议您使用已登录的 YouTube 帐户登录 Firefox 浏览器，以便 MassTube 可以获取并下载所有内容。%s%s最后，在 MassTube 登录菜单中启用该选项并重新加载格式列表。
+FrmLoginMsg_LblMsg_Caption3=要使此选项正常工作，需要使用已登录的 YouTube 帐户，以便 MassTube 可以获取并下载所有内容。%s%s为此，您需要下载并安装 Firefox 浏览器，打开此浏览器并访问 YouTube.com 页面并登录该网站。最后，在 MassTube 中重新加载格式列表。
+FrmLoginMsg_LblMsg_Caption4=要使此选项正常工作，需要使用已登录 Firefox 浏览器的 YouTube 帐户，以便 MassTube 可以获取并下载所有内容。%s%s最后，在 MassTube 中重新加载格式列表。
+FrmLoginMsg_ChkMostrarMsg_Caption=不再显示此消息
+FrmLoginMsg_BtnFirefox_Caption=下载 Firefox
+FrmLoginMsg_BtnFirefox2_Caption=检查 YouTube 登录
+
+FrmDownloading_Caption=下载管理器
+FrmDownloading_Label3_Caption=文件：
+FrmDownloading_Label5_Caption=状态：
+
+BtnAceptar_Caption=确定
+BtnCancelar_Caption=取消
+BtnCerrar_Caption=关闭
+BtnDonar_Caption=捐赠
+BtnLimpiar_Caption=清理
+BtnOpen_Caption=打开文件夹
+BtnCancelar_Caption2=正在取消...
+BtnCancelar_Caption3=关闭
+BtnOpen_Caption2=重新启动
+BtnOpen_Caption3=重试
+BtnPlay_Caption=播放
+BtnOcultar_Hint=隐藏
+BtnGracias_Caption=谢谢！
+
+MessagePanel_HistorialVacio=历史为空。
+MessagePanel_ErrorRespaldandoHistorial=尝试创建备份时发生错误。
+MessagePanel_ErrorImportandoHistorial=尝试导入历史文件时发生错误。
+MessagePanel_TextBoxVacio=文本框为空。请输入有效的视频 URL。
+MessagePanel_URLInvalida=无效的 URL。请输入有效的视频 URL。
+MessagePanel_NoVideoResults=URL中没有视频结果。
+
+MessageBox_ImportarHistorial_Text=您确定要导入选定的历史文件吗？
+MessageBox_LimpiarHistorial_Text=您确定要从历史记录中删除选中的视频吗？
+MessageBox_Confirmation_Caption=确认
+MessageBox_Information_Caption=信息
+MessageBox_ContentNotSupported_Text=%s 允许您下载大多数类型的 YouTube 视频，但同时不支持从该网站下载以下类型的视频内容：%s- 无需 YouTube 帐户即可观看年龄限制视频%s- 无需 YouTube 帐户即可收听不同语言的音频%s- 无需 YouTube 帐户即可获得 256k 音频质量的视频（高级版）%s- 正在直播的视频%s- 国家/地区限制的视频%s- 市场限制的视频
+MessageBox_DescargaActiva_Caption=下载引擎处于活动状态
+MessageBox_DescargaActiva_Text=下载引擎当前处于活动状态。请等待其完成或取消它。
+MessageBox_FolderNotAvailable_Caption=下载文件夹不可用
+MessageBox_FolderNotAvailable=下载文件夹不存在或被手动移动/重命名。
+MessageBox_PlayerNoAvailable_Caption=没有关联的播放器
+MessageBox_PlayerNoAvailable=显然，在您的系统中没有关联的播放器来打开 %s 视频文件。%s 您是否要下载附加组件“K-Lite 编解码器包完整版（免费）”以便播放此格式及其他格式？%s 单击“是”以访问“K-Lite 编解码器包完整版（免费）”的外部主页。%s 单击“否”以在系统中搜索兼容的播放器。%s 单击“取消”以打开下载文件夹。
+MessageBox_UnableToPlay_Caption=无法播放文件
+MessageBox_UnableToPlay=无法从应用程序播放视频文件。您是否要打开下载文件夹？
+MessageBox_VideofileNotAvailable_Caption=视频文件不可用
+MessageBox_VideofileNotAvailable=视频文件不存在或被手动移动/重命名。您是否要打开下载文件夹？
+MessageBox_DKAccepted_Text=谢谢！%s 您的捐赠密钥已成功接受。%s%s %s 及所有功能现已激活。祝您玩得开心 (:
+MessageBox_DKAccepted_Caption=捐赠密钥已接受
+MessageBox_ReloadFormatList_Caption=要使此选项生效，请现在重新加载 %s 目录中的格式列表。
+
+Str_ImgBtnYTInfo_Hint=在 %s YouTube 网站上观看视频预览
+Str_HistorialTotalUno=总计：%s 个视频链接在历史记录中
+Str_HistorialTotalVarios=总计：%s 个视频链接在历史记录中
+Str_HistorialResultadoUno=结果：%s 个视频链接在历史记录中找到
+Str_HistorialResultadoVarios=结果：%s 个视频链接在历史记录中找到
+Str_FreeEditionGroupHeaderText=%s 质量
+Str_UltraEditionGroupHeaderText=%s 质量
+Str_ErrorInfoDuracionVideo=错误：无法获取视频时长
+Str_ErrorInfoRecuentoVideo=错误：无法获取视频信息
+Str_ErrorInfoFechaVideo=错误：无法获取视频日期
+Str_CompletaInfoVideo=%s 时长 %s 播放次数 %s 发布日期
+Str_DescargarAudioComo=下载音频为 %s%s
+Str_DescargarVideoComo=下载视频为 %s%s 
+Str_ReproducirAudioComo=播放音频为 %s%s
+Str_ReproducirVideoComo=播放视频为 %s%s
+Str_AnalyzingURL=正在分析 URL...
+Str_SearchingVideos=正在搜索视频...
+Str_DescargandoInicializando=正在初始化下载...
+Str_DescargandoInicializandoInfo=正在获取信息，请稍候...
+Str_Descargando=正在下载 %s
+Str_DescargandoParteVideoPasoPal=正在下载视频部分%s
+Str_DescargandoParteAudioPasoCaption=正在下载音频...
+Str_DescargandoParteAudioPasoPal1=正在下载音频部分...
+Str_DescargandoParteAudioPasoPal2=正在下载音频部分 %s
+Str_DescargandoPorcentajeYTamanoTotal=%s / %s
+Str_Completing=正在完成...
+Str_CancelingDownloadCaption=正在取消下载
+Str_CancelingDownload=正在取消下载...
+Str_CompletingVideoFile=正在完成视频文件
+Str_CompletingVideoFile2=正在完成视频文件，请稍候...
+Str_CompletingAudioFile=正在完成音频文件
+Str_CompletingAudioFile2=正在完成音频文件，请稍候...
+Str_ConvertingAudioFile=正在转换音频文件
+Str_ConvertingAudioFile2=正在转换音频文件，请稍候...
+Str_DownloadCanceled=下载已取消
+Str_DownloadCanceled2=手动取消下载
+Str_DownloadError=下载错误
+Str_DownloadError2=尝试下载此内容时出错
+Str_DownloadComplete=下载完成
+Str_DownloadComplete2=下载成功完成
+Str_CDHint=在此输入您的 %s。

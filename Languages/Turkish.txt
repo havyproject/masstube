@@ -1,0 +1,185 @@
+﻿; **********************************************************************
+; ***                                                                ***
+; *** MassTube 2027 v22.2.0.237 için Türkçe dil dosyası              ***
+; ***                                                                ***
+; *** Çeviri: Fahri Avcı (fahriavci@gmail.com)                       ***
+; ***                                                                ***
+; *** Last revision: December 6, 2026                                ***
+; ***                                                                ***
+; **********************************************************************
+
+[OpcionesIdioma]
+NombreIdioma=Turkish (Türkçe)
+
+[Textos]
+FrmMassTube_MnuArchivo_Caption=Dosya
+FrmMassTube_MnuSalir_Caption=Uygulamadan Çık
+FrmMassTube_MnuOpciones_Caption=Ayarlar
+FrmMassTube_MnuIdioma_Caption=Dil
+FrmMassTube_MnuTraducirAMasIdiomas_Caption=Bize yardımcı olun, uygulamayı kendi dilinize çevirin!
+FrmMassTube_MnuDestFolder_Caption=İndirme Klasörünü Değiştir...
+FrmMassTube_MnuHistorial_Caption=Geçmiş Yöneticisi
+FrmMassTube_MnuLimpiarHistorial_Caption=Temizle...
+FrmMassTube_MnuRespaldarHistorial_Caption=Yedekle...
+FrmMassTube_MnuImportarHistorial_Caption=İçe Aktar...
+FrmMassTube_MnuLogin_Caption=Giriş Yap
+FrmMassTube_MnuLoginActive_Caption=YouTube Hesabıyla Giriş Yap
+FrmMassTube_MnuAudioTrack_Caption=İndirilecek Ses Dilini Seç...
+FrmMassTube_Use256Quality_Caption=Get 256k Audio Instead 128k If Available (Premium)
+FrmMassTube_MnuSiempreVisible_Caption=Pencereyi Üstte Tut
+FrmMassTube_MnuRecordarPosicionVentana_Caption=Pencere Konumunu Hatırla
+FrmMassTube_MnuMinimizar_Caption=Kapatmak Yerine Simge Durumuna Küçült
+FrmMassTube_UseAV1Codec_Caption=Get AV1 Codec for MP4 Instead H264 If Available
+FrmMassTube_MnuAyuda_Caption=Yardım
+FrmMassTube_MnuPrereqs_Caption=Gereksinimler (Adım Adım Kontrol)
+FrmMassTube_MnuPrereqs2_Caption=Önerilen Araçlar
+FrmMassTube_MnuFirefox_Caption=Firefox İndir ve Kur
+FrmMassTube_MnuFirefox2_Caption=Firefox’ta YouTube Girişini Kontrol Et
+FrmMassTube_MnuCerts_Caption=Kök Sertifika Güncellemesini İndir ve Kur
+FrmMassTube_MnuKB2999226_Caption=KB2999226 Güncellemesini İndir ve Kur
+FrmMassTube_MnuKB3126587_Caption=KB3126587 Güncellemesini İndir ve Kur
+FrmMassTube_MnuW7DLL_Caption=Win Core Path x86 DLL İndir ve Kur
+FrmMassTube_MnuKLite_Caption=K-Lite Codec Pack İndir ve Kur
+FrmMassTube_MnuSubs_Caption=Altyazıları Çevrim İçi İndir
+FrmMassTube_MnuContentNotSupported_Caption=Desteklenmeyen İçerik Bilgisi
+FrmMassTube_MnuFacebookWeb_Caption=Fan Sayfasını Ziyaret Et
+FrmMassTube_MnuSitioOficial_Caption=Resmi Web Sitesini Ziyaret Et
+FrmMassTube_MnuJuegoMJ_Caption=Play Michael Jackson Memory Puzzle Game!
+FrmMassTube_MnuJuegoMB_Caption=Play Beatles Memory Puzzle Game!
+FrmMassTube_MnuJuegoME_Caption=Play Emoji Memory Puzzle Game!
+FrmMassTube_MnuAppIE_Caption=Unpack and Extract Inno Setup-based Installers!
+FrmMassTube_MnuCheckUpdates_Caption=Güncellemeleri Kontrol Et...
+FrmMassTube_MnuPlus_Caption=Bağış Yap ve Ultra Sürümü Kullan!
+FrmMassTube_MnuAcercaDe_Caption=%s Hakkında...
+FrmMassTube_BtnHistorialShow_Hint=Geçmiş Listesini Göster
+FrmMassTube_BtnHistorialHide_Hint=Geçmiş Listesini Gizle
+FrmMassTube_BtnAnalizar_Hint=Sol Tık: Video Ara%sSağ Tık: İndirme Klasörünü Aç
+FrmMassTube_EdtEnlace_TextHint=Buraya bir YouTube video bağlantısı girin
+FrmMassTube_Label2_Caption=Yukarıdaki alana bir YouTube video bağlantısı yapıştırın veya tarayıcınızdan bu pencereye sürükleyip bırakın.
+FrmMassTube_Image1_Hint=Buraya tıklayarak örnek bir YouTube videosu deneyin!
+FrmMassTube_SaveDialog1_Title=Geçmişi Yedekle
+FrmMassTube_SaveDialog1_Filter=%s Geçmiş Dosyası %s
+FrmMassTube_OpenDialog1_Title=Geçmişi İçe Aktar
+FrmMassTube_OpenDialog1_Filter=%s Geçmiş Dosyası %s
+FrmMassTube_PopItemMostrarAplicacion_Caption=Ana Pencereyi Göster
+
+FrmDestinationFolder_Caption=İndirme Klasörünü Değiştir
+FrmDestinationFolder_Label1_Caption=Yeni klasör seçmek için yol çubuğuna sol tıklayın veya klasörü açmak için sağ tıklayın.
+
+FrmHistorial_Caption=Geçmişi Temizle
+FrmHistorial_Label1_Caption=Geçmişten kalıcı olarak silmek istediğiniz videoları işaretleyin.
+FrmHistorial_MnuChequearTodos_Caption=Tümünü Seç
+FrmHistorial_MnuChequearNada_Caption=Seçimi Kaldır
+
+FrmAbout_Caption=%s Hakkında
+FrmAbout_Label2_Caption=Sürüm %s
+FrmAbout_Label5_Caption=Özel teşekkürler:
+FrmAbout_BtnDonar_Caption=Bağış Yap ve Ultra Sürümün Keyfini Çıkar!
+FrmAbout_BtnCreditos_Caption=Ek katkıda bulunanları göster...
+
+FrmActualizador_Caption=%s Güncelleyici
+FrmActualizador_BtnDescargar_Caption=İndir
+FrmActualizador_LblEstado_Caption1=Güncellemeler kontrol ediliyor, lütfen bekleyin...
+FrmActualizador_LblEstado_Caption2=%s %s v%s sürümü mevcut!
+FrmActualizador_LblEstado_Caption3=%s %s güncel.
+FrmActualizador_LblEstado_Caption4=Güncelleyici çalıştırılırken bir hata oluştu.
+
+FrmRegApp_Caption=Bağış Yap ve Ultra Sürümün Keyfini Çıkar!
+FrmRegApp_LblDescripcion_Caption=%s uygulamasının %s sürümünü kullanıyorsunuz. Bağış yaparak %s sürümüne geçin ve aşağıdaki avantajların keyfini çıkarın:
+FrmRegApp_MemBeneficios_Lines=- 24 saat içinde e-posta ile Ultra aktivasyon anahtarı alın.%s- 4K, Quad HD ve 8K çözünürlüklerde video indirme özelliğini açın.%s- Farklı dillerde ses parçalarıyla video indirin.%s- Enable video downloads with AV1 codec for MP4 format.%s- Enable audio downloads with 256k quality.%s- MP3, FLAC, OGG ve M4A formatlarında en yüksek kalitede ses dönüştürme.%s- XVideos sitesinden (yetişkin içerik) yüksek kaliteli video indirme.
+
+FrmLoginMsg_Caption=Firefox ile YouTube Girişi
+FrmLoginMsg_WithoutAcountInformationCaption=Without Using a YouTube Account
+FrmLoginMsg_LblMsg_Caption=YouTube’daki bazı kısıtlamalar nedeniyle, tüm içeriklerin indirilebilmesi için giriş yapılmış bir YouTube hesabı kullanmanız önerilir.%s%sBunun için Firefox indirip kurun, tarayıcıyı açıp YouTube’a giriş yapın. Ardından MassTube’da giriş seçeneğini etkinleştirip format listesini yenileyin.
+FrmLoginMsg_LblMsg_Caption2=YouTube’daki bazı kısıtlamalar nedeniyle, Firefox’ta giriş yapılmış bir YouTube hesabı kullanmanız önerilir.%s%sArdından MassTube giriş seçeneğini etkinleştirip format listesini yenileyin.
+FrmLoginMsg_LblMsg_Caption3=Bu özelliğin düzgün çalışması için giriş yapılmış bir YouTube hesabı gereklidir.%s%sFirefox indirip kurun, YouTube’a giriş yapın ve ardından MassTube’da format listesini yenileyin.
+FrmLoginMsg_LblMsg_Caption4=Bu özelliğin düzgün çalışması için Firefox’ta giriş yapılmış bir YouTube hesabı gereklidir.%s%sArdından MassTube’da format listesini yenileyin.
+FrmLoginMsg_ChkMostrarMsg_Caption=Bu mesajı tekrar gösterme
+FrmLoginMsg_BtnFirefox_Caption=Firefox İndir
+FrmLoginMsg_BtnFirefox2_Caption=YouTube Girişini Kontrol Et
+
+FrmDownloading_Caption=İndirme Yöneticisi
+FrmDownloading_Label3_Caption=Dosya:
+FrmDownloading_Label5_Caption=Durum:
+
+BtnAceptar_Caption=Tamam
+BtnCancelar_Caption=İptal
+BtnCerrar_Caption=Kapat
+BtnDonar_Caption=Bağış Yap
+BtnLimpiar_Caption=Temizle
+BtnOpen_Caption=Klasörü Aç
+BtnCancelar_Caption2=İptal Ediliyor...
+BtnCancelar_Caption3=Kapat
+BtnOpen_Caption2=Yeniden Başlat
+BtnOpen_Caption3=Tekrar Dene
+BtnPlay_Caption=Oynat
+BtnOcultar_Hint=Gizle
+BtnGracias_Caption=Teşekkürler!
+
+MessagePanel_HistorialVacio=Geçmiş boş.
+MessagePanel_ErrorRespaldandoHistorial=Geçmiş yedeklenirken bir hata oluştu.
+MessagePanel_ErrorImportandoHistorial=Geçmiş içe aktarılırken bir hata oluştu.
+MessagePanel_TextBoxVacio=Metin alanı boş. Lütfen geçerli bir video bağlantısı girin.
+MessagePanel_URLInvalida=Geçersiz bağlantı. Lütfen geçerli bir video URL’si girin.
+MessagePanel_NoVideoResults=Bağlantıda video bulunamadı.
+
+MessageBox_ImportarHistorial_Text=Seçilen geçmiş dosyasını içe aktarmak istediğinize emin misiniz?
+MessageBox_LimpiarHistorial_Text=İşaretlenen videoları geçmişten kaldırmak istediğinize emin misiniz?
+MessageBox_Confirmation_Caption=Onay
+MessageBox_Information_Caption=Bilgi
+MessageBox_ContentNotSupported_Text=%s çoğu YouTube videosunu indirmenize izin verir, ancak aşağıdaki içerik türlerini desteklemez:%s- YouTube hesabı olmadan yaş kısıtlı videolar%s- YouTube hesabı olmadan farklı dilde ses parçaları%s- Videos with 256k audio quality without a YouTube account (Premium)%s- Canlı yayın videoları%s- Ülke kısıtlı videolar%s- Bölge kısıtlı videolar
+MessageBox_DescargaActiva_Caption=İndirme Motoru Aktif
+MessageBox_DescargaActiva_Text=Şu anda bir indirme işlemi devam ediyor. Tamamlanmasını bekleyin veya iptal edin.
+MessageBox_FolderNotAvailable_Caption=İndirme Klasörü Kullanılamıyor
+MessageBox_FolderNotAvailable=İndirme klasörü mevcut değil veya manuel olarak taşınmış/yeniden adlandırılmış.
+MessageBox_PlayerNoAvailable_Caption=Oynatıcı Bulunamadı
+MessageBox_PlayerNoAvailable=Sisteminizde %s video dosyalarını açacak bir oynatıcı bulunamadı.%sBu ve diğer formatları oynatabilmek için "K-Lite Codec Pack Full (Ücretsiz)" bileşenini indirmek ister misiniz?%sEvet: Resmi indirme sayfasını açar.%sHayır: Sisteminizde uyumlu oynatıcı arar.%sİptal: İndirme klasörünü açar.
+MessageBox_UnableToPlay_Caption=Dosya Oynatılamıyor
+MessageBox_UnableToPlay=Video dosyası uygulama içinde oynatılamıyor. İndirme klasörünü açmak ister misiniz?
+MessageBox_VideofileNotAvailable_Caption=Video Dosyası Bulunamadı
+MessageBox_VideofileNotAvailable=Video dosyası mevcut değil veya taşınmış/yeniden adlandırılmış. İndirme klasörünü açmak ister misiniz?
+MessageBox_DKAccepted_Text=Teşekkürler!%sBağış anahtarınız başarıyla kabul edildi.%s%s %s ve tüm özellikler artık aktif. İyi eğlenceler!
+MessageBox_DKAccepted_Caption=Bağış Anahtarı Kabul Edildi
+MessageBox_ReloadFormatList_Caption=For this option take effect, now reload the list of formats in %s.
+
+Str_ImgBtnYTInfo_Hint=Videoyu YouTube sayfasında önizle
+Str_HistorialTotalUno=Toplam: Geçmişte %s video bağlantısı
+Str_HistorialTotalVarios=Toplam: Geçmişte %s video bağlantısı
+Str_HistorialResultadoUno=Sonuç: Geçmişte %s video bulundu
+Str_HistorialResultadoVarios=Sonuç: Geçmişte %s video bulundu
+Str_FreeEditionGroupHeaderText=%s kalite
+Str_UltraEditionGroupHeaderText=%s kalite
+Str_ErrorInfoDuracionVideo=Hata: Video bilgisi alınamadı
+Str_ErrorInfoRecuentoVideo=Hata: Video bilgisi alınamadı
+Str_ErrorInfoFechaVideo=Hata: Video tarihi alınamadı
+Str_CompletaInfoVideo=%s süre %s görüntülenme %s yayınlanma
+Str_DescargarAudioComo=Ses olarak indir%s%s
+Str_DescargarVideoComo=Video olarak indir%s%s
+Str_ReproducirAudioComo=Ses olarak oynat%s%s
+Str_ReproducirVideoComo=Video olarak oynat%s%s
+Str_AnalyzingURL=Bağlantı analiz ediliyor...
+Str_SearchingVideos=Videolar aranıyor...
+Str_DescargandoInicializando=İndirme başlatılıyor...
+Str_DescargandoInicializandoInfo=Bilgiler alınıyor, lütfen bekleyin...
+Str_Descargando=İndiriliyor%s
+Str_DescargandoParteVideoPasoPal=Video parçası indiriliyor%s
+Str_DescargandoParteAudioPasoCaption=Ses indiriliyor...
+Str_DescargandoParteAudioPasoPal1=Ses parçası indiriliyor...
+Str_DescargandoParteAudioPasoPal2=Ses parçası indiriliyor%s
+Str_DescargandoPorcentajeYTamanoTotal=%s / %s
+Str_Completing=Tamamlanıyor...
+Str_CancelingDownloadCaption=İndirme İptal Ediliyor
+Str_CancelingDownload=İndirme iptal ediliyor...
+Str_CompletingVideoFile=Video Dosyası Tamamlanıyor
+Str_CompletingVideoFile2=Video dosyası tamamlanıyor, lütfen bekleyin...
+Str_CompletingAudioFile=Ses Dosyası Tamamlanıyor
+Str_CompletingAudioFile2=Ses dosyası tamamlanıyor, lütfen bekleyin...
+Str_ConvertingAudioFile=Ses Dosyası Dönüştürülüyor
+Str_ConvertingAudioFile2=Ses dosyası dönüştürülüyor, lütfen bekleyin...
+Str_DownloadCanceled=İndirme İptal Edildi
+Str_DownloadCanceled2=İndirme kullanıcı tarafından iptal edildi
+Str_DownloadError=İndirme Hatası
+Str_DownloadError2=Bu içerik indirilirken hata oluştu
+Str_DownloadComplete=İndirme Tamamlandı
+Str_DownloadComplete2=İndirme başarıyla tamamlandı
+Str_CDHint=Buraya %s girin.

@@ -1,0 +1,185 @@
+﻿; **********************************************************************
+; ***                                                                ***
+; *** English language for MassTube 2027 v22.2.0.237                 ***
+; ***                                                                ***
+; *** Maintained by Havy Alegria (Havysoft project - masstube.cl)    ***
+; ***                                                                ***
+; *** Last revision: December 6, 2026                                ***
+; ***                                                                ***
+; **********************************************************************
+
+[OpcionesIdioma]
+NombreIdioma=English (English)
+
+[Textos]
+FrmMassTube_MnuArchivo_Caption=File
+FrmMassTube_MnuSalir_Caption=Exit Application
+FrmMassTube_MnuOpciones_Caption=Options
+FrmMassTube_MnuIdioma_Caption=Language
+FrmMassTube_MnuTraducirAMasIdiomas_Caption=Help us and translate yourself into your native language!
+FrmMassTube_MnuDestFolder_Caption=Change Download Folder...
+FrmMassTube_MnuHistorial_Caption=History Manager
+FrmMassTube_MnuLimpiarHistorial_Caption=Clean...
+FrmMassTube_MnuRespaldarHistorial_Caption=Backup...
+FrmMassTube_MnuImportarHistorial_Caption=Import...
+FrmMassTube_MnuLogin_Caption=Login
+FrmMassTube_MnuLoginActive_Caption=Use YouTube Account
+FrmMassTube_MnuAudioTrack_Caption=Specify Preferred Language for Audio Track...
+FrmMassTube_Use256Quality_Caption=Get 256k Audio Instead 128k If Available (Premium)
+FrmMassTube_MnuSiempreVisible_Caption=Window Always on Top
+FrmMassTube_MnuRecordarPosicionVentana_Caption=Remember Current Window Position
+FrmMassTube_MnuMinimizar_Caption=Minimize Window Instead Exit
+FrmMassTube_UseAV1Codec_Caption=Get AV1 Codec for MP4 Instead H264 If Available
+FrmMassTube_MnuAyuda_Caption=Help
+FrmMassTube_MnuPrereqs_Caption=Prerequisites (Check Step by Step)
+FrmMassTube_MnuPrereqs2_Caption=Recommended Tools
+FrmMassTube_MnuFirefox_Caption=Download and Install Firefox
+FrmMassTube_MnuFirefox2_Caption=Check YouTube Login in Firefox
+FrmMassTube_MnuCerts_Caption=Download and Install Root Certificates Update
+FrmMassTube_MnuKB2999226_Caption=Download and Install KB2999226 Update
+FrmMassTube_MnuKB3126587_Caption=Download and Install KB3126587 Update
+FrmMassTube_MnuW7DLL_Caption=Download and Install Win Core Path x86 DLL
+FrmMassTube_MnuKLite_Caption=Download and Install K-Lite Codec Pack
+FrmMassTube_MnuSubs_Caption=Download Subtitles Online
+FrmMassTube_MnuContentNotSupported_Caption=Not Supported Content Information
+FrmMassTube_MnuFacebookWeb_Caption=Visit Fanpage
+FrmMassTube_MnuSitioOficial_Caption=Visit Website
+FrmMassTube_MnuJuegoMJ_Caption=Play Michael Jackson Memory Puzzle Game!
+FrmMassTube_MnuJuegoMB_Caption=Play Beatles Memory Puzzle Game!
+FrmMassTube_MnuJuegoME_Caption=Play Emoji Memory Puzzle Game!
+FrmMassTube_MnuAppIE_Caption=Unpack and Extract Inno Setup-based Installers!
+FrmMassTube_MnuCheckUpdates_Caption=Check for Updates...
+FrmMassTube_MnuPlus_Caption=Donate and Enjoy the Ultra!
+FrmMassTube_MnuAcercaDe_Caption=About %s...
+FrmMassTube_BtnHistorialShow_Hint=Show History List
+FrmMassTube_BtnHistorialHide_Hint=Hide History List
+FrmMassTube_BtnAnalizar_Hint=Left-Click: Search Videos%sRight-Click: Open Download Folder
+FrmMassTube_EdtEnlace_TextHint=Enter here a YouTube video link
+FrmMassTube_Label2_Caption=Paste a YouTube video link in the text bar above or drag and drop the link from your web browser to this window.
+FrmMassTube_Image1_Hint=Click here to test a YouTube video now! 
+FrmMassTube_SaveDialog1_Title=Backup History
+FrmMassTube_SaveDialog1_Filter=%s History File %s
+FrmMassTube_OpenDialog1_Title=Import History
+FrmMassTube_OpenDialog1_Filter=%s History File %s
+FrmMassTube_PopItemMostrarAplicacion_Caption=Show Main Window
+
+FrmDestinationFolder_Caption=Change Download Folder
+FrmDestinationFolder_Label1_Caption=Left-click on path bar to select a new folder, or right-click to browse this folder.
+
+FrmHistorial_Caption=Clean History
+FrmHistorial_Label1_Caption=Click on checkboxes of the videos you want to permanently remove from the history.
+FrmHistorial_MnuChequearTodos_Caption=Check All
+FrmHistorial_MnuChequearNada_Caption=Uncheck All
+
+FrmAbout_Caption=About %s
+FrmAbout_Label2_Caption=Version %s
+FrmAbout_Label5_Caption=Special thanks:
+FrmAbout_BtnDonar_Caption=Donate and Enjoy the Ultra!
+FrmAbout_BtnCreditos_Caption=Show additional credits...
+
+FrmActualizador_Caption=%s Updater
+FrmActualizador_BtnDescargar_Caption=Download
+FrmActualizador_LblEstado_Caption1=Checking for updates, please wait...
+FrmActualizador_LblEstado_Caption2=%s %s v%s is available!
+FrmActualizador_LblEstado_Caption3=%s %s is up to date.
+FrmActualizador_LblEstado_Caption4=An error has occurred while trying to run the updater.
+
+FrmRegApp_Caption=Donate and Enjoy the Ultra!
+FrmRegApp_LblDescripcion_Caption=You are using the %s edition of %s. Switch to the %s by making a money donation and enjoy the following benefits:
+FrmRegApp_MemBeneficios_Lines=- Receive a Donation Key in your email in less than 24 hours to activate the Ultra.%s- Enable video downloads in 4K, Quad HD and 8K resolutions.%s- Enable video downloads with audio tracks in different languages.%s- Enable video downloads with AV1 codec for MP4 format.%s- Enable audio downloads with 256k quality.%s- Enable audio conversions of MP3, FLAC, OGG and M4A in the highest quality.%s- Enable video downloads from XVideos site (adult content) in HQ.
+
+FrmLoginMsg_Caption=YouTube Login in Firefox
+FrmLoginMsg_WithoutAcountInformationCaption=Without Using a YouTube Account
+FrmLoginMsg_LblMsg_Caption=Due some current restrictions on YouTube, it is recommended to use a logged-in YouTube account so that MassTube can obtain and download all content.%s%sTo do this, you need to download and install Firefox, open this browser and visit YouTube.com page and log in to the site. Finally enable the option in MassTube Login menu and reload the format list.
+FrmLoginMsg_LblMsg_Caption2=Due some current restrictions on YouTube, it's recommended to use a YouTube account logged into Firefox browser so MassTube can obtain and download all content.%s%sFinally enable the option in MassTube Login menu and reload the format list.
+FrmLoginMsg_LblMsg_Caption3=For this option to work correctly, it is required to use a logged-in YouTube account so that MassTube can obtain and download all the content.%s%sTo do this, you need to download and install Firefox, open this browser and visit YouTube.com page and log in to the site. Finally reload the list of formats in MassTube.
+FrmLoginMsg_LblMsg_Caption4=For this option to work correctly, it is required to use a YouTube account logged into Firefox browser so that MassTube can obtain and download all the content.%s%sFinally reload the list of formats in MassTube.
+FrmLoginMsg_ChkMostrarMsg_Caption=Don't show this message again
+FrmLoginMsg_BtnFirefox_Caption=Download Firefox
+FrmLoginMsg_BtnFirefox2_Caption=Check YouTube login
+
+FrmDownloading_Caption=Download Manager
+FrmDownloading_Label3_Caption=File:
+FrmDownloading_Label5_Caption=Status:
+
+BtnAceptar_Caption=OK
+BtnCancelar_Caption=Cancel
+BtnCerrar_Caption=Close
+BtnDonar_Caption=Donate
+BtnLimpiar_Caption=Clean
+BtnOpen_Caption=Open Folder
+BtnCancelar_Caption2=Canceling...
+BtnCancelar_Caption3=Close
+BtnOpen_Caption2=Restart
+BtnOpen_Caption3=Try Again
+BtnPlay_Caption=Play
+BtnOcultar_Hint=Hide
+BtnGracias_Caption=Thank you!
+
+MessagePanel_HistorialVacio=The History is empty.
+MessagePanel_ErrorRespaldandoHistorial=An error has occurred while trying to create the backup.
+MessagePanel_ErrorImportandoHistorial=An error has occurred while trying to import the History file.
+MessagePanel_TextBoxVacio=The text field is empty. Please enter a valid video URL.
+MessagePanel_URLInvalida=Invalid URL. Please enter a valid video URL.
+MessagePanel_NoVideoResults=No video results in the URL.
+
+MessageBox_ImportarHistorial_Text=Are you sure you want to import the selected history file?
+MessageBox_LimpiarHistorial_Text=Are you sure you want to remove the checked videos from the history list?
+MessageBox_Confirmation_Caption=Confirmation
+MessageBox_Information_Caption=Information
+MessageBox_ContentNotSupported_Text=%s allows you to download most types of YouTube videos, but at the same time, it does not support downloading the following video content from this site:%s- Age restricted videos without a YouTube account%s- Audio tracks in different languages ​​for videos ​​without a YouTube account%s- Videos with 256k audio quality without a YouTube account (Premium)%s- Live streams now videos%s- Country-blocked videos%s- Market-blocked videos
+MessageBox_DescargaActiva_Caption=Download engine active
+MessageBox_DescargaActiva_Text=The download engine is currently active. Wait until it is complete or cancel it.
+MessageBox_FolderNotAvailable_Caption=Download folder not available
+MessageBox_FolderNotAvailable=The download folder does not exist or was moved/renamed manually.
+MessageBox_PlayerNoAvailable_Caption=No player associated
+MessageBox_PlayerNoAvailable=Apparently there is no associated player to open %s video files in your system.%sDo you want to download the additional component "K-Lite Codec Pack Full (Free)" in order to play this and other formats?%sClick Yes to visit external homepage of "K-Lite Codec Pack Full (Free)".%sClick No to search a compatible player in your system.%sClick Cancel to open the download folder.
+MessageBox_UnableToPlay_Caption=Unable to play the file
+MessageBox_UnableToPlay=Unable to play the video file from the application. Do you want to open the download folder?
+MessageBox_VideofileNotAvailable_Caption=Video file not available
+MessageBox_VideofileNotAvailable=The video file does not exist or was moved/renamed manually. Do you want to open the download folder?
+MessageBox_DKAccepted_Text=Thank you!%sYour Donation Key has been accepted successfully.%s%s %s and all features are now activated. Have fun (:*
+MessageBox_DKAccepted_Caption=Donation Key accepted
+MessageBox_ReloadFormatList_Caption=For this option take effect, now reload the list of formats in %s.
+
+Str_ImgBtnYTInfo_Hint=Watch video preview on%sYouTube page
+Str_HistorialTotalUno=Total: %s video link in History
+Str_HistorialTotalVarios=Total: %s video links in History
+Str_HistorialResultadoUno=Result: %s video link found in History
+Str_HistorialResultadoVarios=Result: %s video links found in History
+Str_FreeEditionGroupHeaderText=%s qualities
+Str_UltraEditionGroupHeaderText=%s qualities
+Str_ErrorInfoDuracionVideo=Error: Unable to get video 
+Str_ErrorInfoRecuentoVideo=Error: Unable to get video 
+Str_ErrorInfoFechaVideo=Error: Unable to get video date
+Str_CompletaInfoVideo=%s length %s views %s published
+Str_DescargarAudioComo=Download audio as%s%s
+Str_DescargarVideoComo=Download video as%s%s 
+Str_ReproducirAudioComo=Play audio as%s%s
+Str_ReproducirVideoComo=Play video as%s%s
+Str_AnalyzingURL=Analyzing URL...
+Str_SearchingVideos=Searching videos...
+Str_DescargandoInicializando=Initializing Download...
+Str_DescargandoInicializandoInfo=Getting information, please wait...
+Str_Descargando=Downloading%s
+Str_DescargandoParteVideoPasoPal=Downloading video part%s
+Str_DescargandoParteAudioPasoCaption=Downloading Audio...
+Str_DescargandoParteAudioPasoPal1=Downloading audio part...
+Str_DescargandoParteAudioPasoPal2=Downloading audio part%s
+Str_DescargandoPorcentajeYTamanoTotal=%s of %s
+Str_Completing=Completing...
+Str_CancelingDownloadCaption=Canceling Download
+Str_CancelingDownload=Canceling download...
+Str_CompletingVideoFile=Completing Video File
+Str_CompletingVideoFile2=Completing video file, please wait...
+Str_CompletingAudioFile=Completing Audio File
+Str_CompletingAudioFile2=Completing audio file, please wait...
+Str_ConvertingAudioFile=Converting Audio File
+Str_ConvertingAudioFile2=Converting audio file, please wait...
+Str_DownloadCanceled=Download Canceled
+Str_DownloadCanceled2=Download canceled manually
+Str_DownloadError=Download Error
+Str_DownloadError2=Error when trying to download this content
+Str_DownloadComplete=Download Complete
+Str_DownloadComplete2=Download completed successfully
+Str_CDHint=Enter here your %s.
