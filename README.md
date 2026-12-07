@@ -1,1 +1,1 @@
-Official mirror for binaries archive/releases of MassTube from Havy Alegria (Havysoft)
+Official mirror for binaries archive/releases of MassTube 2027 from Havy Alegria (Havysoft)
